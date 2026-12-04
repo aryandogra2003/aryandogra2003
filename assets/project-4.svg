@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="210" viewBox="0 0 430 210">
+<defs>
+  <radialGradient id="p4-g"><stop offset="0" stop-color="#39c5cf" stop-opacity=".3"/><stop offset="1" stop-color="#39c5cf" stop-opacity="0"/></radialGradient>
+  <radialGradient id="p4-b"><stop offset="0" stop-color="#2f81f7" stop-opacity=".28"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></radialGradient>
+  <clipPath id="p4-c"><rect x="1" y="1" width="428" height="208" rx="14"/></clipPath>
+</defs>
+<style>
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+</style>
+<rect x="1" y="1" width="428" height="208" rx="14" fill="#0d1117"/>
+<g clip-path="url(#p4-c)">
+  <ellipse cx="64" cy="10" rx="160" ry="90" fill="url(#p4-b)"/>
+  <ellipse cx="366" cy="210" rx="170" ry="100" fill="url(#p4-g)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-25 -6;0 0" dur="13s" repeatCount="indefinite"/>
+  </ellipse>
+</g>
+<rect x="1" y="1" width="428" height="208" rx="14" fill="none" stroke="#3d5a80" stroke-width="1.3"/>
+<circle cx="20" cy="18" r="2.5" fill="#39c5cf"/>
+<text x="30" y="22" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b949e">frontend lead · team of 5</text>
+<circle cx="410" cy="18" r="4" fill="#6e7681"/>
+<line x1="1" y1="34" x2="429" y2="34" stroke="#3d5a80" stroke-opacity=".8"/>
+<text x="20" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" fill="#f0f6fc">Capstone Portal<tspan dx="6" fill="#39c5cf" style="animation:blink 1.1s step-end infinite">_</tspan></text>
+<rect x="289" y="50" width="121" height="22" rx="11" fill="#39c5cf" fill-opacity=".14" stroke="#39c5cf" stroke-opacity=".8"/>
+<text x="350" y="65" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" fill="#39c5cf">5,000+ students</text>
+<text x="20" y="90" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8b949e">Project and evaluation management that moved the</text><text x="20" y="107" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8b949e">capstone lifecycle for 5,000+ students off paper.</text>
+<rect x="20.0" y="142" width="72" height="20" rx="10.0" fill="#0d1117" stroke="#39c5cf" stroke-opacity=".75"/><text x="55.8" y="155.8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#c9d1d9">Next.js</text><rect x="98.5" y="142" width="117" height="20" rx="10.0" fill="#0d1117" stroke="#39c5cf" stroke-opacity=".75"/><text x="157.0" y="155.8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#c9d1d9">TanStack Query</text><rect x="222.5" y="142" width="65" height="20" rx="10.0" fill="#0d1117" stroke="#39c5cf" stroke-opacity=".75"/><text x="255.0" y="155.8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#c9d1d9">Django</text><rect x="294.5" y="142" width="91" height="20" rx="10.0" fill="#0d1117" stroke="#39c5cf" stroke-opacity=".75"/><text x="340.0" y="155.8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#c9d1d9">PostgreSQL</text>
+<text x="20" y="184" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8b949e"><tspan fill="#39c5cf">●</tspan> private</text>
+<text x="410" y="184" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#6e7681">2025</text>
+</svg>

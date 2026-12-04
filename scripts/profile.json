@@ -1,0 +1,211 @@
+{
+  "headline": "Software engineer who automates the work people do by hand.",
+  "role": "Software Engineer 1 @ Providence India · Hyderabad, IN",
+  "header_pills": [
+    "C# · .NET",
+    "Azure",
+    "React / Next.js",
+    "LangGraph · RAG"
+  ],
+  "projects": [
+    {
+      "name": "Stryde",
+      "tag": "ios · react-native",
+      "summary": "Run together with friends anywhere, live. GPS tracking, real-time leaderboards and cross-city group runs over WebSockets.",
+      "tech": [
+        "React Native",
+        "FastAPI",
+        "WebSockets",
+        "Redis"
+      ],
+      "outcome": "Live on App Store",
+      "year": "2026",
+      "accent": "#3fb950",
+      "link": "https://apps.apple.com/in/app/stryde/id6759480506",
+      "link_label": "App Store"
+    },
+    {
+      "name": "IronOps",
+      "tag": "saas · multi-tenant",
+      "summary": "The operating system for a gym: members, payments, staff, reminder campaigns and AI-generated briefings.",
+      "tech": [
+        "Expo",
+        "Supabase",
+        "PostgreSQL",
+        "Groq LLM"
+      ],
+      "outcome": "Live beta",
+      "year": "2026",
+      "accent": "#58a6ff",
+      "link": "https://iron-ops-beta.vercel.app",
+      "link_label": "iron-ops-beta.vercel.app"
+    },
+    {
+      "name": "GenAI Series",
+      "tag": "ai · agents",
+      "summary": "Agents, RAG and LangGraph from first principles: multi-agent systems, graph RAG and human-in-the-loop.",
+      "tech": [
+        "LangGraph",
+        "LangChain",
+        "Ollama",
+        "Streamlit"
+      ],
+      "outcome": "Open source",
+      "year": "2026",
+      "accent": "#a371f7",
+      "link": "https://github.com/aryandogra2003/GenAI_Series",
+      "link_label": "github"
+    },
+    {
+      "name": "Capstone Portal",
+      "tag": "frontend lead · team of 5",
+      "summary": "Project and evaluation management that moved the capstone lifecycle for 5,000+ students off paper.",
+      "tech": [
+        "Next.js",
+        "TanStack Query",
+        "Django",
+        "PostgreSQL"
+      ],
+      "outcome": "5,000+ students",
+      "year": "2025",
+      "accent": "#39c5cf",
+      "link": null,
+      "link_label": "private"
+    },
+    {
+      "name": "Rehmat",
+      "tag": "hackathon · fintech",
+      "summary": "Donations to verified charities with integrated payments and real-time impact tracking.",
+      "tech": [
+        "React",
+        "Django",
+        "PostgreSQL"
+      ],
+      "outcome": "1st of 500+",
+      "year": "2025",
+      "accent": "#d29922",
+      "link": "https://github.com/aryandogra2003/Rehmat",
+      "link_label": "github"
+    },
+    {
+      "name": "ChatNest",
+      "tag": "realtime · mern",
+      "summary": "Full-stack real-time chat with Socket.io messaging, authentication and a responsive UI.",
+      "tech": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Socket.io"
+      ],
+      "outcome": "Live demo",
+      "year": "2025",
+      "accent": "#f0883e",
+      "link": "https://github.com/aryandogra2003/chat-app",
+      "link_label": "github"
+    }
+  ],
+  "stack": [
+    [
+      "Backend",
+      [
+        ".NET Core",
+        "ASP.NET Core",
+        "EF Core",
+        "FastAPI",
+        "Node.js",
+        "GraphQL",
+        "CQRS"
+      ]
+    ],
+    [
+      "Cloud",
+      [
+        "Azure Functions",
+        "Service Bus",
+        "Azure SQL",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Argo CD",
+        "GitHub Actions"
+      ]
+    ],
+    [
+      "Interfaces",
+      [
+        "React",
+        "Next.js",
+        "React Native",
+        "TanStack Query",
+        "Material UI"
+      ]
+    ],
+    [
+      "AI",
+      [
+        "LangChain",
+        "LangGraph",
+        "RAG",
+        "Vector stores",
+        "Ollama",
+        "Groq"
+      ]
+    ],
+    [
+      "Data",
+      [
+        "PostgreSQL",
+        "Redis",
+        "MongoDB",
+        "Supabase"
+      ]
+    ],
+    [
+      "Languages",
+      [
+        "C#",
+        "Python",
+        "TypeScript",
+        "C++",
+        "PowerShell"
+      ]
+    ]
+  ],
+  "socials": [
+    [
+      "GitHub",
+      "@aryandogra2003",
+      "G",
+      "#f0f6fc",
+      "https://github.com/aryandogra2003"
+    ],
+    [
+      "LinkedIn",
+      "aryandogra25",
+      "in",
+      "#58a6ff",
+      "https://linkedin.com/in/aryandogra25"
+    ],
+    [
+      "Portfolio",
+      "View site",
+      "P",
+      "#a371f7",
+      "https://aryandogra-portfolio.vercel.app/"
+    ],
+    [
+      "Résumé",
+      "Download PDF",
+      "CV",
+      "#3fb950",
+      "https://aryandogra-portfolio.vercel.app/Aryan_Dogra_SDE.pdf"
+    ],
+    [
+      "Email",
+      "Say hi",
+      "@",
+      "#f0883e",
+      "mailto:aryandogra2508@gmail.com"
+    ]
+  ]
+}
