@@ -42,10 +42,10 @@
 </rect>
 <rect x="246.5" y="104" width="186.5" height="106" rx="16" fill="#0d1117" fill-opacity=".75" stroke="#3d5a80"/>
 <text x="266.5" y="134" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".5" fill="#c9d1d9">Contributions</text>
-<text x="266.5" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#39c5cf">215</text>
+<text x="266.5" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#39c5cf">217</text>
 <rect x="266.5" y="188" width="146.5" height="6" rx="3" fill="#21262d"/>
-<rect x="266.5" y="188" width="86.3" height="6" rx="3" fill="#39c5cf">
-  <animate attributeName="width" from="0" to="86.3" dur="1.4s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
+<rect x="266.5" y="188" width="87.1" height="6" rx="3" fill="#39c5cf">
+  <animate attributeName="width" from="0" to="87.1" dur="1.4s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
 </rect>
 <rect x="447.0" y="104" width="186.5" height="106" rx="16" fill="#0d1117" fill-opacity=".75" stroke="#3d5a80"/>
 <text x="467.0" y="134" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".5" fill="#c9d1d9">Repos</text>
